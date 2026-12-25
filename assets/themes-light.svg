@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+<title id="t">What I make — Useful, Fun, Beautiful</title>
+<desc id="d">Useful tools and workflows, fun experiments, and beautiful visual work.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FBF8F1"/>
+    <stop offset="1" stop-color="#EAF2EF"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="320" fill="url(#bg)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+  <g>
+    <rect x="72" y="24" width="336" height="272" rx="20" fill="#FFFFFF" fill-opacity="0.72" stroke="#D8D2C4" stroke-width="1.5"/>
+    <rect x="106" y="58" width="52" height="7" rx="3.5" fill="#B8860B"/>
+    <text x="374" y="72" text-anchor="end" font-size="15" font-weight="700" letter-spacing="2" fill="#8A939C">01</text>
+    <text x="106" y="128" font-size="38" font-weight="700" letter-spacing="-1" fill="#14181D">Useful</text>
+    <text x="106" y="168" font-size="19" fill="#5C6670"><tspan x="106" dy="0">Practical tools, workflows</tspan><tspan x="106" dy="30">and guides that solve</tspan><tspan x="106" dy="30">real problems.</tspan></text>
+    <text x="106" y="262" font-size="12" font-weight="700" letter-spacing="2.5" fill="#B8860B">TOOLS · WORKFLOWS</text>
+  </g>
+  <g>
+    <rect x="432" y="24" width="336" height="272" rx="20" fill="#FFFFFF" fill-opacity="0.72" stroke="#D8D2C4" stroke-width="1.5"/>
+    <rect x="466" y="58" width="52" height="7" rx="3.5" fill="#147D6E"/>
+    <text x="734" y="72" text-anchor="end" font-size="15" font-weight="700" letter-spacing="2" fill="#8A939C">02</text>
+    <text x="466" y="128" font-size="38" font-weight="700" letter-spacing="-1" fill="#14181D">Fun</text>
+    <text x="466" y="168" font-size="19" fill="#5C6670"><tspan x="466" dy="0">Playful experiments and</tspan><tspan x="466" dy="30">unexpected ideas, made</tspan><tspan x="466" dy="30">just to see what happens.</tspan></text>
+    <text x="466" y="262" font-size="12" font-weight="700" letter-spacing="2.5" fill="#147D6E">EXPERIMENTS · PLAY</text>
+  </g>
+  <g>
+    <rect x="792" y="24" width="336" height="272" rx="20" fill="#FFFFFF" fill-opacity="0.72" stroke="#D8D2C4" stroke-width="1.5"/>
+    <rect x="826" y="58" width="52" height="7" rx="3.5" fill="#7C5CBF"/>
+    <text x="1094" y="72" text-anchor="end" font-size="15" font-weight="700" letter-spacing="2" fill="#8A939C">03</text>
+    <text x="826" y="128" font-size="38" font-weight="700" letter-spacing="-1" fill="#14181D">Beautiful</text>
+    <text x="826" y="168" font-size="19" fill="#5C6670"><tspan x="826" dy="0">Visual stories, images</tspan><tspan x="826" dy="30">and films made to be</tspan><tspan x="826" dy="30">looked at slowly.</tspan></text>
+    <text x="826" y="262" font-size="12" font-weight="700" letter-spacing="2.5" fill="#7C5CBF">VISUAL · FILM</text>
+  </g>
+</g>
+</svg>
