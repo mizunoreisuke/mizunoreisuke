@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+<title id="t">MIZUNO — Ideas into products</title><desc id="d">Minimal editorial identity banner.</desc>
+<rect width="1200" height="320" fill="#F7F7F4"/>
+<text x="64" y="76" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="3" fill="#777">INDEPENDENT CREATOR / CREATIVE TECHNOLOGY</text>
+<text x="60" y="190" font-family="Arial,Helvetica,sans-serif" font-size="104" font-weight="700" letter-spacing="-5" fill="#171717">MIZUNO.</text>
+<path d="M64 224H1136" stroke="#CFCFC9" stroke-width="1"/>
+<text x="64" y="270" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#333">Ideas into products.</text>
+<text x="1136" y="270" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2" fill="#888">AI · DESIGN · OPEN SOURCE</text>
+</svg>
