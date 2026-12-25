@@ -1,47 +1,50 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="MIZUNO — Ideas into products">
+<img src="assets/profile-banner.svg" width="100%" alt="MIZUNO — Making useful, fun, and beautiful things with AI">
 
-**AI CREATOR · CREATIVE TECHNOLOGY · INDEPENDENT BUILDING**
+**MADE WITH AI · USEFUL / FUN / BEAUTIFUL**
 
-Exploring the intersection of artificial intelligence, creative tools, and digital production.
+I make and share things created with AI tools — from practical ideas and playful experiments to visual work that is simply nice to look at.
 
-[Selected work](#selected-work)　·　[Focus](#focus)　·　[Connect](#connect)
+[Selected creations](#selected-creations)　·　[What I make](#what-i-make)　·　[Connect](#connect)
 
 </div>
 
 ---
 
-## ABOUT
+## HELLO
 
-I explore how AI can make creative work more expressive, practical, and accessible.
+This is my space for sharing what I make with AI.
 
-My work focuses on designing useful workflows, experimenting with emerging tools, and turning ideas into products that people can actually use.
+I’m interested in using AI tools not just to talk about what they can do, but to turn ideas into things people can see, try, use, or enjoy.
 
-## SELECTED WORK
+Some creations solve a small problem. Some are experiments made just for fun. Others are visual, surprising, or beautiful. The common thread is making something and sharing the result.
 
-### 01 — AI-Video-Workflow
+## SELECTED CREATIONS
 
-**A structured workflow for AI-assisted video production.**
+### 01 — AI Video Workflow
 
-A portable, prompt-driven creator system that helps organize the process from creative direction and scene design to production, review, and delivery.
+**A practical workflow for making videos with AI.**
 
-[View project →](https://github.com/mizunoreisuke/AI-Video-Workflow)
+A prompt-driven system for organizing an AI-assisted video project — from the initial idea and scene design to production, review, and delivery.
+
+[Explore the project →](https://github.com/mizunoreisuke/AI-Video-Workflow)
 
 ![AI Video Workflow process](https://raw.githubusercontent.com/mizunoreisuke/AI-Video-Workflow/main/assets/workflow-overview.svg)
 
-## FOCUS
+## WHAT I MAKE
 
-| AREA | WHAT I'M EXPLORING |
+| THEME | WHAT TO EXPECT |
 |:--|:--|
-| Creative AI | New forms of AI-assisted creation |
-| Workflow design | Reusable systems for complex creative processes |
-| Technical products | Turning concepts into practical tools |
-| Open source | Sharing experiments, resources, and useful work |
+| **Useful** | Practical tools, workflows, guides, and small solutions |
+| **Fun** | Playful experiments, unexpected ideas, and things worth trying |
+| **Beautiful** | Visual creations, images, videos, and design experiments |
 
-## CURRENT INTERESTS
+## MY APPROACH
 
-AI-assisted creation　/　Video workflows　/　Creative tools　/　Automation　/　Open source
+- **Make things:** explore AI tools through real creations.
+- **Keep experimenting:** try different formats, workflows, and ideas.
+- **Share the process:** publish useful results and learnings along the way.
 
 ## CONNECT
 
@@ -51,6 +54,6 @@ AI-assisted creation　/　Video workflows　/　Creative tools　/　Automation
 
 <div align="center">
 
-<sub>INDEPENDENT CREATION · THOUGHTFUL TOOLS · CONTINUOUS EXPLORATION</sub>
+<sub>MADE WITH AI · SHARED WITH CURIOSITY</sub>
 
 </div>
