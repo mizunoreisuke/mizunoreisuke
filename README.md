@@ -56,7 +56,7 @@ A portable, prompt-driven workflow that takes a video from the first idea throug
 
 <div align="center">
 
-**[GitHub — @mizunoreisuke](https://github.com/mizunoreisuke)**　·　**[TikTok — @mizunoreisuke](https://www.tiktok.com/@mizunoreisuke)**
+**[GitHub — @mizunoreisuke](https://github.com/mizunoreisuke)**　·　**[X — @routeking_](https://x.com/routeking_)**　·　**[TikTok — @mizunoreisuke](https://www.tiktok.com/@mizunoreisuke)**
 
 <sub>MADE WITH AI · SHARED WITH CURIOSITY</sub>
 
